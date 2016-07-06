@@ -20,7 +20,7 @@ Changes to `/model` should generally be testable strictly via unit tests, since 
 * **Sanity check**
     * Consider loading Draft.js examples in the browser to verify that your changes do not affect basic loading and rendering.
 
-Component changes tend to be more challenging to test, since they often require manual browser testing. For that reason, we provide an extensive [manual test plan](#) for component changes. Please use it as a guide for testing your change in the browser.
+Component changes tend to be more challenging to test, since they often require manual browser testing. For that reason, we provide an extensive [manual test plan](https://github.com/facebook/draft-js/wiki/Manual-Testing) for component changes. Please use it as a guide for testing your change in the browser.
 
 -
 
