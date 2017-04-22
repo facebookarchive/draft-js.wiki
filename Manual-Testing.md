@@ -29,6 +29,10 @@ Yes! This is not an exhaustive list, despite its length. If you have ideas for o
 
 -
 
+### Examples
+
+* Please load and briefly play with each of [the examples included in the github project.](https://github.com/facebook/draft-js/tree/master/examples).
+
 ### Rendering
 
 Load an example rich editor. Verify proper rendering of:
