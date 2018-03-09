@@ -240,6 +240,9 @@ _Load an editor in your browser and switch to your test language._
 * Telex (Vietnamese)
     * type: nawngj
     * output: nặng
+* Pinyin - Simplified (Chinese)
+    * type: ni hao
+    * output: 你好
 * *More examples welcome!*
 
 -
